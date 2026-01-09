@@ -1,0 +1,130 @@
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.showcase {
+    /* min-height: 82vh; */
+    color: #f1e7e7;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 32px;
+    background:
+      linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+      url("netflix-octobre-contenus-2022.jpg") center/cover no-repeat;
+}
+
+.showcase-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+     min-height: 56px;
+}
+
+.showcase-top img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 24px;
+    transform: translate(500%, 50%);
+    max-width: 100px;
+    display: block;
+    max-width: 10%;
+    height: auto;
+    position: relative;
+}
+
+.btn {
+    background: #e50914;
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    cursor: pointer;
+}
+
+.btn-rounded {
+    border-radius: 4px;
+    box-shadow: 10px 20px 20px rgba(218, 27, 27, 0.51);
+    cursor: pointer;
+}
+
+
+.footer {
+    background: #141414;
+    color: #b3b3b3;
+    padding: 40px 20px;
+    font-size: 14px;
+}
+
+.footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.footer-help {
+    margin-bottom: 18px;
+}
+
+.footer-grid {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+     flex-wrap: wrap; 
+}
+
+.footer-col {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 220px;
+    min-width: 160px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col li {
+    margin-bottom: 8px;
+}
+
+.footer-col a {
+    color: #b3b3b3;
+    text-decoration: none;
+    transition: color .15s;
+}
+
+.footer-col a:hover {
+    color: #ffffff;
+}
+
+.footer-bottom {
+    margin-top: 24px;
+    font-size: 13px;
+    color: #888;
+}
+
+
+@media (min-width: 900px) {
+    .footer-col { flex: 0 0 calc((100% - 3 * 24px) / 4); }
+}
+
+@media (max-width: 599px) {
+    .footer-grid { flex-direction: column; gap: 12px; }
+    .footer-col { min-width: 0; }
+}
+
+
+a { color: inherit; }
+img { display: block; max-width: 100%; height: auto; }
